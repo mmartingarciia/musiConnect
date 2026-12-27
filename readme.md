@@ -119,6 +119,23 @@ entrada +A 3 ┤   ├ 6  entrada −B
 - C6 va lo más cerca posible de las patas 8 y 4. Los cables cortos reducen el ruido.
 - Las líneas de la protoboard pueden venir cortadas a la mitad: unir los tramos de GND.
 
+### Placa impresa (opcional)
+
+De 7 × 4,6 cm, en una sola capa y sin puentes. Reemplaza a la protoboard: es el mismo circuito, con R3 repartida en dos resistencias en serie (R3 de 15 kΩ y R9 de 3,3 kΩ).
+
+- [Dibujo para planchar](hardware/preamp/pcb/preamp_planchar.pdf)
+- [Guía de montaje](hardware/preamp/pcb/preamp_montaje.pdf)
+- Archivos de KiCad en `hardware/preamp/pcb/`
+
+1. Imprimir el dibujo en **láser, al 100 %** y sin espejar. La línea de control tiene que medir 100 mm.
+2. Apoyar el lado impreso contra el cobre limpio y planchar. En el cobre, las letras tienen que leerse al derecho.
+3. Retocar con marcador indeleble lo que falte, atacar la placa y limpiar el tóner.
+4. Agujerear con 0,8 mm, 1 mm para J1, J2, J3 y R8, y 3 mm en las esquinas.
+5. Soldar del lado del cobre, según la guía de montaje: primero resistencias y diodos, después el zócalo y al final los capacitores.
+6. Unir J2 al KL25Z: 5V a P5V_USB y GND a GND. **SAL queda suelto hasta medir.**
+
+En esta placa OUT es el agujero SAL. En lugar de la prueba con la pata 5, alcanza con comprobar que OUT mida cerca del 82 % de lo que mide la pata 7: eso confirma que R6 y R7 están bien.
+
 ### Medir antes de conectar a la placa
 
 **PTE20 soporta como máximo 3,6 V.** Con OUT todavía suelto, enchufar el USB y medir respecto de GND, sin nada en el jack:

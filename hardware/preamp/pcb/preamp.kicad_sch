@@ -1,0 +1,1674 @@
+(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "a076a4f6-9469-53c3-a163-729fe37c8134") (paper "A4")
+(title_block (title "MusiConnect: preamp de la fase 1"))
+(lib_symbols
+(symbol "Connector_Generic:Conn_01x02"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x02_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:D"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "D_0_1"
+			(polyline
+				(pts
+					(xy -1.27 1.27) (xy -1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:C_Polarized"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C_Polarized"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "CP_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_Polarized_0_1"
+			(rectangle
+				(start -2.286 0.508)
+				(end 2.286 1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 2.286) (xy -0.762 2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 2.794) (xy -1.27 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.286 -0.508)
+				(end -2.286 -1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+		)
+		(symbol "C_Polarized_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Connector_Generic:Conn_01x03"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x03_1_1"
+			(rectangle
+				(start -1.27 3.81)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Amplifier_Operational:LM2904"
+		(pin_names
+			(offset 0.127)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LM2904"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm358.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual Operational Amplifiers, DIP-8/SOIC-8/TSSOP-8/VSSOP-8"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "dual opamp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LM2904_1_1"
+			(polyline
+				(pts
+					(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin output line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "LM2904_2_1"
+			(polyline
+				(pts
+					(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin input line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "LM2904_3_1"
+			(pin power_in line
+				(at -2.54 -7.62 90)
+				(length 3.81)
+				(name "V-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 7.62 270)
+				(length 3.81)
+				(name "V+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "power:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 30.48 59.69 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "bac89ffb-1aa8-5db8-9d58-9d0b07664f48")
+ (property "Reference" "J1" (at 33.48 51.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "JACK" (at 33.48 53.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical" (at 30.48 59.69 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "94f72ef0-a75d-5528-b63e-c7edd78cc744"))
+ (pin "2" (uuid "c792bc61-5d13-5e0d-8c3f-47b4fe69924d"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "J1") (unit 1)))))
+(wire (pts (xy 25.40 59.69) (xy 22.86 59.69)) (stroke (width 0) (type default)) (uuid "9cf1c6d1-80ae-54d3-a4b7-eea85ada8cdb"))
+(label "JACK" (at 22.86 59.69 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "54644181-1bd6-5bda-8ef5-33fca091cae4"))
+(wire (pts (xy 25.40 62.23) (xy 22.86 62.23)) (stroke (width 0) (type default)) (uuid "4fafa225-86ac-5305-ba82-c9f815dba194"))
+(label "GND" (at 22.86 62.23 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "808e76c7-bf9e-5537-8403-8b4adfaf98cc"))
+(symbol (lib_id "Device:R") (at 54.61 59.69 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "21bcf624-6f52-5f08-85d1-d3756fec9924")
+ (property "Reference" "R1" (at 57.61 51.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "1k" (at 57.61 53.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 54.61 59.69 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "624b0d04-fab6-5bf1-9d32-fd926b52a39a"))
+ (pin "2" (uuid "f6b793f7-d5f8-57b3-b3a9-f3be3d909613"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "R1") (unit 1)))))
+(wire (pts (xy 54.61 55.88) (xy 54.61 53.34)) (stroke (width 0) (type default)) (uuid "a1ed521a-4a54-5a80-ac2c-37b9a4445aa8"))
+(label "JACK" (at 54.61 53.34 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b9d8def8-63aa-5da6-9a5e-3a26a39ab85c"))
+(wire (pts (xy 54.61 63.50) (xy 54.61 66.04)) (stroke (width 0) (type default)) (uuid "2005a3db-c5a2-5672-a8cb-fd94107d279a"))
+(label "N1" (at 54.61 66.04 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "8edc56b4-45c8-5f23-9f94-850a14df83ae"))
+(symbol (lib_id "Device:C") (at 80.01 59.69 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "894aa09d-9d80-5735-bc6c-8a340fe403cf")
+ (property "Reference" "C1" (at 83.01 51.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "22n" (at 83.01 53.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" (at 80.01 59.69 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "87930516-e72e-5836-82f0-f5cabe1b6009"))
+ (pin "2" (uuid "60185047-efa9-5b36-81c1-d0f59cd29b45"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "C1") (unit 1)))))
+(wire (pts (xy 80.01 55.88) (xy 80.01 53.34)) (stroke (width 0) (type default)) (uuid "4b77e3fd-d386-5f44-9f7f-a85c9c424041"))
+(label "N1" (at 80.01 53.34 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "31b6f3a5-7ec4-5a29-8812-026478ec532b"))
+(wire (pts (xy 80.01 63.50) (xy 80.01 66.04)) (stroke (width 0) (type default)) (uuid "68ffc5de-eda6-5b5a-8702-0cf4a200c131"))
+(label "IN" (at 80.01 66.04 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "046172f7-1243-5da4-a5f5-c071d57e009c"))
+(symbol (lib_id "Device:R") (at 105.41 59.69 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0757b8b3-bbbd-53c9-b4f3-c1646c05e4b5")
+ (property "Reference" "R2" (at 108.41 51.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "1M" (at 108.41 53.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 105.41 59.69 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "6f5f910d-944b-5a38-b22e-763c72276c72"))
+ (pin "2" (uuid "df772fd5-c8d9-58f8-9a0d-cb0b7efc5073"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "R2") (unit 1)))))
+(wire (pts (xy 105.41 55.88) (xy 105.41 53.34)) (stroke (width 0) (type default)) (uuid "58e1670b-a729-5d13-aab0-fc85650aa9c7"))
+(label "VREF" (at 105.41 53.34 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6307cd89-fa1e-5acf-a2bf-fe65d522d440"))
+(wire (pts (xy 105.41 63.50) (xy 105.41 66.04)) (stroke (width 0) (type default)) (uuid "e3e76177-1e5b-5b84-b643-022a01218ff1"))
+(label "IN" (at 105.41 66.04 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "b6f27823-0ad7-5489-a737-db2038005521"))
+(symbol (lib_id "Device:D") (at 129.54 59.69 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7f271d11-27c2-516d-a7b7-843aa9005e81")
+ (property "Reference" "D1" (at 132.54 51.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "1N4148" (at 132.54 53.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Diode_THT:D_DO-35_SOD27_P10.16mm_Horizontal" (at 129.54 59.69 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "cc95590d-1214-57a5-b9c5-8f48c5de43f6"))
+ (pin "2" (uuid "ae75734e-79a5-5a35-a271-da022cd00e24"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "D1") (unit 1)))))
+(wire (pts (xy 125.73 59.69) (xy 123.19 59.69)) (stroke (width 0) (type default)) (uuid "30859621-4071-56d7-8e53-7c64d42bf2c9"))
+(label "5VF" (at 123.19 59.69 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "8f270296-5ca8-5172-b50d-92e1eb4d5cb1"))
+(wire (pts (xy 133.35 59.69) (xy 135.89 59.69)) (stroke (width 0) (type default)) (uuid "74c2897c-529d-5b91-8312-d1d5f84b868b"))
+(label "IN" (at 135.89 59.69 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "7a9678fe-4fb3-5deb-a10f-0de3f68a33da"))
+(symbol (lib_id "Device:D") (at 154.94 59.69 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9e832508-bac5-57f2-9bd1-f0a8e0bfb078")
+ (property "Reference" "D2" (at 157.94 51.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "1N4148" (at 157.94 53.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Diode_THT:D_DO-35_SOD27_P10.16mm_Horizontal" (at 154.94 59.69 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "20497562-fb3e-5741-9312-553b2dac1219"))
+ (pin "2" (uuid "3d1a99fe-027a-5668-b33f-ad8ee095fb43"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "D2") (unit 1)))))
+(wire (pts (xy 151.13 59.69) (xy 148.59 59.69)) (stroke (width 0) (type default)) (uuid "c32dc421-469d-5f7d-bb09-d5c0a25b7934"))
+(label "IN" (at 148.59 59.69 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d21062e3-ed89-5e8e-abc4-c93813fe8831"))
+(wire (pts (xy 158.75 59.69) (xy 161.29 59.69)) (stroke (width 0) (type default)) (uuid "5ebc3762-918f-52f1-aff7-8e52dd4ceed0"))
+(label "GND" (at 161.29 59.69 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c9a98054-7927-5e6d-a678-f96bae0fa35d"))
+(symbol (lib_id "Device:R") (at 30.48 100.33 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "508d9e94-1b1c-59cf-9f43-0c23f056e380")
+ (property "Reference" "R3" (at 33.48 92.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "15k" (at 33.48 94.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 30.48 100.33 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "d72c1360-7e92-545f-a0b7-7e434044880d"))
+ (pin "2" (uuid "5c775184-6ed2-52d3-93a8-d63cef54736d"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "R3") (unit 1)))))
+(wire (pts (xy 30.48 96.52) (xy 30.48 93.98)) (stroke (width 0) (type default)) (uuid "c6c03859-9a43-5325-adad-cf6e229dd9f8"))
+(label "5VF" (at 30.48 93.98 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e9ef2d8b-1058-5593-a117-9bd8e74171e9"))
+(wire (pts (xy 30.48 104.14) (xy 30.48 106.68)) (stroke (width 0) (type default)) (uuid "00dadefa-d543-581d-a08b-df1f721caef3"))
+(label "MID" (at 30.48 106.68 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "02bc5020-6e9e-5c02-9ef1-542663ee3386"))
+(symbol (lib_id "Device:R") (at 54.61 100.33 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b743c25b-9500-5362-aa4d-8999f1b4a531")
+ (property "Reference" "R9" (at 57.61 92.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "3k3" (at 57.61 94.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 54.61 100.33 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "084f1e9e-a5a5-5c65-ad83-f142c0eee5c0"))
+ (pin "2" (uuid "4c01ecd7-def9-5085-aad8-5dbbdefd16d0"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "R9") (unit 1)))))
+(wire (pts (xy 54.61 96.52) (xy 54.61 93.98)) (stroke (width 0) (type default)) (uuid "95763c46-a8a6-5cc9-a91a-4328543dc708"))
+(label "MID" (at 54.61 93.98 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "38758cc0-3097-5cd5-9525-8bbc68e0b783"))
+(wire (pts (xy 54.61 104.14) (xy 54.61 106.68)) (stroke (width 0) (type default)) (uuid "5c7fc582-657e-55b0-9cb0-8f7a39e761da"))
+(label "VREF" (at 54.61 106.68 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e64f4179-cee2-5294-9bfd-5dcc5e6a4ebe"))
+(symbol (lib_id "Device:R") (at 80.01 100.33 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "23324249-0d13-5ea8-b66c-102ac79068df")
+ (property "Reference" "R4" (at 83.01 92.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "10k" (at 83.01 94.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 80.01 100.33 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "a8894368-7742-5439-ab9a-cd62301678fa"))
+ (pin "2" (uuid "5ba2a581-751b-51b9-bd49-755618a61c4d"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "R4") (unit 1)))))
+(wire (pts (xy 80.01 96.52) (xy 80.01 93.98)) (stroke (width 0) (type default)) (uuid "1ccb3262-c116-518c-93f1-93d058aa65bd"))
+(label "VREF" (at 80.01 93.98 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4292907b-6caf-5c2a-a6f2-1a0408510d4c"))
+(wire (pts (xy 80.01 104.14) (xy 80.01 106.68)) (stroke (width 0) (type default)) (uuid "dc604d9f-d092-5b45-b99a-c41845b47885"))
+(label "GND" (at 80.01 106.68 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "ae97b8a4-7f17-58a3-b710-5ccb76ae8726"))
+(symbol (lib_id "Device:C_Polarized") (at 105.41 100.33 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "136a172e-c5b5-59bf-baec-89016db78ddd")
+ (property "Reference" "C2" (at 108.41 92.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "10u" (at 108.41 94.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm" (at 105.41 100.33 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "4412ff9a-0119-587e-87bf-a206a91caba9"))
+ (pin "2" (uuid "dd3267bb-04cf-5b59-8245-2753b0ca5792"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "C2") (unit 1)))))
+(wire (pts (xy 105.41 96.52) (xy 105.41 93.98)) (stroke (width 0) (type default)) (uuid "33f20bdb-78b5-55e8-bd83-94fa689f5453"))
+(label "VREF" (at 105.41 93.98 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2c7418be-834b-5cf3-a452-01845e68aa79"))
+(wire (pts (xy 105.41 104.14) (xy 105.41 106.68)) (stroke (width 0) (type default)) (uuid "644598c6-4284-5e1a-96aa-7a144fa54295"))
+(label "GND" (at 105.41 106.68 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "6f1d95aa-0017-5456-99b2-d117da6564e0"))
+(symbol (lib_id "Device:R") (at 129.54 100.33 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5d5414df-c8fb-5822-9016-14e71aca7992")
+ (property "Reference" "R5" (at 132.54 92.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "10k" (at 132.54 94.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 129.54 100.33 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "a054c3c8-60b9-570c-bfd0-aa3a95a82909"))
+ (pin "2" (uuid "9ab506fe-194c-5162-a833-9a43f6fc4966"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "R5") (unit 1)))))
+(wire (pts (xy 129.54 96.52) (xy 129.54 93.98)) (stroke (width 0) (type default)) (uuid "ba2aa66a-bf98-5cb9-b778-bc5c2fa8c273"))
+(label "FB" (at 129.54 93.98 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "bb9d6b0e-124f-56e1-9052-9a3a4816f521"))
+(wire (pts (xy 129.54 104.14) (xy 129.54 106.68)) (stroke (width 0) (type default)) (uuid "04f14daf-f750-5c4a-9241-927edfc7e15d"))
+(label "N5" (at 129.54 106.68 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "db77bebb-af8e-514e-9653-1d09f63219ce"))
+(symbol (lib_id "Device:C_Polarized") (at 154.94 100.33 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4452babb-f43b-57b3-b5e7-90eba927cb37")
+ (property "Reference" "C3" (at 157.94 92.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "10u" (at 157.94 94.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm" (at 154.94 100.33 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "fd275032-39a4-5e74-80dc-0cbd60681971"))
+ (pin "2" (uuid "4fd5a04c-5d3f-582b-9617-5afc5597c230"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "C3") (unit 1)))))
+(wire (pts (xy 154.94 96.52) (xy 154.94 93.98)) (stroke (width 0) (type default)) (uuid "d6909027-04de-50ff-996d-7d350b6d328c"))
+(label "N5" (at 154.94 93.98 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4033e947-2643-5a04-8388-310fbb9803bc"))
+(wire (pts (xy 154.94 104.14) (xy 154.94 106.68)) (stroke (width 0) (type default)) (uuid "93ebbe03-3cb2-5001-ad0d-b3d8f54920d0"))
+(label "GND" (at 154.94 106.68 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "8e7b0d92-8e79-524a-89f7-8a5e32964158"))
+(symbol (lib_id "Device:R") (at 30.48 139.70 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "391a89eb-5824-5444-8928-6317702b35bb")
+ (property "Reference" "R8" (at 33.48 131.70 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "10" (at 33.48 133.70 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal" (at 30.48 139.70 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "96c17b44-d524-5378-9dbb-b680e20c4057"))
+ (pin "2" (uuid "22a1c153-23b9-5ea4-a8be-36dfbfa76b70"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "R8") (unit 1)))))
+(wire (pts (xy 30.48 135.89) (xy 30.48 133.35)) (stroke (width 0) (type default)) (uuid "c718174e-38fb-5067-ad04-ceb917afe23c"))
+(label "5V" (at 30.48 133.35 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1762637a-2544-5b4b-b42e-0abcb2cef0fb"))
+(wire (pts (xy 30.48 143.51) (xy 30.48 146.05)) (stroke (width 0) (type default)) (uuid "e6341801-1d5f-5b84-a934-bec14769a428"))
+(label "5VF" (at 30.48 146.05 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "b82dbe0a-0236-5051-9a18-683b869e6182"))
+(symbol (lib_id "Device:C_Polarized") (at 54.61 139.70 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e29403a6-ced0-54dc-aeee-a9a667faa20b")
+ (property "Reference" "C5" (at 57.61 131.70 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "100u" (at 57.61 133.70 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P2.50mm" (at 54.61 139.70 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "34478f3d-4ab6-569c-9713-02eb4c23f574"))
+ (pin "2" (uuid "03439150-2d76-5174-95d7-35461d2b494b"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "C5") (unit 1)))))
+(wire (pts (xy 54.61 135.89) (xy 54.61 133.35)) (stroke (width 0) (type default)) (uuid "299100ce-941e-5137-ae26-bdf0197199a3"))
+(label "5VF" (at 54.61 133.35 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "becc3739-9762-5935-8cd1-5b6c4452bede"))
+(wire (pts (xy 54.61 143.51) (xy 54.61 146.05)) (stroke (width 0) (type default)) (uuid "1f02a543-31bb-5fd2-8af6-9538f91ad489"))
+(label "GND" (at 54.61 146.05 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "bf5f91a9-3b29-5639-a4e5-5b34add1b39f"))
+(symbol (lib_id "Device:C") (at 80.01 139.70 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c1e18bb2-a353-5ad7-b293-97d5d03cf5d7")
+ (property "Reference" "C6" (at 83.01 131.70 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "100n" (at 83.01 133.70 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" (at 80.01 139.70 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "0137ce18-8cdc-5ab1-b678-2d4809908606"))
+ (pin "2" (uuid "a6af9bf0-cad4-57c2-b220-adf68a0a0e7c"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "C6") (unit 1)))))
+(wire (pts (xy 80.01 135.89) (xy 80.01 133.35)) (stroke (width 0) (type default)) (uuid "0ed4d788-9366-5a76-869d-ae3f6aed9402"))
+(label "5VF" (at 80.01 133.35 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "bc56edec-9591-5ecf-b657-1d329ee0d499"))
+(wire (pts (xy 80.01 143.51) (xy 80.01 146.05)) (stroke (width 0) (type default)) (uuid "0d5d5c46-8251-50bc-b6a9-0032440970d8"))
+(label "GND" (at 80.01 146.05 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "da51c299-b6da-5b24-96e0-a7e7950ee572"))
+(symbol (lib_id "Device:R") (at 105.41 139.70 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c89622eb-d49a-5656-b593-a1e0c9d9a589")
+ (property "Reference" "R6" (at 108.41 131.70 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "1k" (at 108.41 133.70 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 105.41 139.70 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "62285eab-f447-5da0-9600-e5aa3ac5a596"))
+ (pin "2" (uuid "177423d7-0eb1-504c-b8e6-220c0bc6743d"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "R6") (unit 1)))))
+(wire (pts (xy 105.41 135.89) (xy 105.41 133.35)) (stroke (width 0) (type default)) (uuid "b47c1109-fb4a-51f3-806e-f23112a9b655"))
+(label "OUTB" (at 105.41 133.35 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "bb7866a5-c139-579d-9ac1-4f4170d07052"))
+(wire (pts (xy 105.41 143.51) (xy 105.41 146.05)) (stroke (width 0) (type default)) (uuid "a19697af-4c65-58ef-8cff-f5eb4152b353"))
+(label "OUT" (at 105.41 146.05 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "3c8f1eee-4837-5cff-a8e4-c44a292ea7bf"))
+(symbol (lib_id "Device:R") (at 129.54 139.70 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b92a8189-4736-53ed-99e2-77d92404ccc8")
+ (property "Reference" "R7" (at 132.54 131.70 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "4k7" (at 132.54 133.70 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 129.54 139.70 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "0734bca6-deef-5d51-8156-e29f21a6cc8f"))
+ (pin "2" (uuid "6b4e509d-1a1a-5756-8ca6-bcea5376e641"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "R7") (unit 1)))))
+(wire (pts (xy 129.54 135.89) (xy 129.54 133.35)) (stroke (width 0) (type default)) (uuid "e629f70a-0bf0-5af4-bb77-b5d55a6c5815"))
+(label "OUT" (at 129.54 133.35 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "080b62f8-0f8d-573c-82ed-c93852683447"))
+(wire (pts (xy 129.54 143.51) (xy 129.54 146.05)) (stroke (width 0) (type default)) (uuid "cc0f71e2-4a55-527f-9ba7-0d0fb8af25f9"))
+(label "GND" (at 129.54 146.05 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "43d2e351-f7ee-54fe-b54d-eeeb63a19e9a"))
+(symbol (lib_id "Device:C") (at 154.94 139.70 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "433bda73-2473-5479-812e-72980d736322")
+ (property "Reference" "C4" (at 157.94 131.70 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "4n7" (at 157.94 133.70 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm" (at 154.94 139.70 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "61faf552-ebf4-5138-a869-ff90e73ec3d0"))
+ (pin "2" (uuid "7f742bad-ebee-5807-9bba-9924a72110cf"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "C4") (unit 1)))))
+(wire (pts (xy 154.94 135.89) (xy 154.94 133.35)) (stroke (width 0) (type default)) (uuid "f2563ca3-902c-57f4-932b-be7fd488b3e9"))
+(label "OUT" (at 154.94 133.35 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1f7a3be7-8c21-5715-895e-3678b443c6c7"))
+(wire (pts (xy 154.94 143.51) (xy 154.94 146.05)) (stroke (width 0) (type default)) (uuid "7ec6b942-d7f1-5e9c-8c09-3b1300a8a814"))
+(label "GND" (at 154.94 146.05 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "dd209f50-c5d0-5dcc-9443-92edba9a921f"))
+(symbol (lib_id "Connector_Generic:Conn_01x03") (at 190.50 139.70 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "964bbe68-5c7a-5c12-aaf7-81f78c7ce41f")
+ (property "Reference" "J2" (at 193.50 131.70 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "KL25Z" (at 193.50 133.70 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" (at 190.50 139.70 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "dd7729aa-cec4-56ba-b1f8-890f127edd7d"))
+ (pin "2" (uuid "b3a9fe9e-b791-58a0-b81e-626687a3a23e"))
+ (pin "3" (uuid "9896aa7f-6004-530c-aa15-bc8c94c7567d"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "J2") (unit 1)))))
+(wire (pts (xy 185.42 137.16) (xy 182.88 137.16)) (stroke (width 0) (type default)) (uuid "2728925d-a7c0-5c2c-83bd-f4ee9fee3fc8"))
+(label "5V" (at 182.88 137.16 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e7988346-5906-5b0e-bea0-33520a42c8eb"))
+(wire (pts (xy 185.42 139.70) (xy 182.88 139.70)) (stroke (width 0) (type default)) (uuid "8eee820f-2ae1-5787-a371-156fbfccb37d"))
+(label "GND" (at 182.88 139.70 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "ee51c5ec-cf2c-5c7c-9034-bba6466f66c2"))
+(wire (pts (xy 185.42 142.24) (xy 182.88 142.24)) (stroke (width 0) (type default)) (uuid "80f627cd-02f3-5747-92aa-26b67b75de94"))
+(label "OUT" (at 182.88 142.24 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "c9468a89-850b-5202-b343-660987ba70d9"))
+(symbol (lib_id "Connector_Generic:Conn_01x03") (at 224.79 139.70 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8180bffa-0fc8-5091-9a40-813a4aaecd9f")
+ (property "Reference" "J3" (at 227.79 131.70 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "POTE" (at 227.79 133.70 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical" (at 224.79 139.70 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "f4e3546a-e772-5f9e-b092-26530d089da9"))
+ (pin "2" (uuid "7a4cd6d2-4b11-555e-b2ee-789eb30e68f3"))
+ (pin "3" (uuid "57110d40-c75b-5632-901d-a19ec43aa3e3"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "J3") (unit 1)))))
+(wire (pts (xy 219.71 137.16) (xy 217.17 137.16)) (stroke (width 0) (type default)) (uuid "94d8abad-b8da-5f0e-b71c-ba678e994661"))
+(label "FB" (at 217.17 137.16 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d44657e3-f29e-52cf-87aa-7cf3a425f425"))
+(wire (pts (xy 219.71 139.70) (xy 217.17 139.70)) (stroke (width 0) (type default)) (uuid "5f00f990-9d6f-512e-a789-4bd84f458cfc"))
+(label "OUTB" (at 217.17 139.70 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "db9a37c3-baa5-5f79-a96e-ba2356c77c64"))
+(wire (pts (xy 219.71 142.24) (xy 217.17 142.24)) (stroke (width 0) (type default)) (uuid "673e5f4f-926f-5272-83a4-36330799f529"))
+(label "OUTB" (at 217.17 142.24 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "71912cf4-f3dd-57d2-902e-bc5d7b3a116d"))
+(symbol (lib_id "Amplifier_Operational:LM2904") (at 190.50 59.69 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ac4a84ca-febd-5e63-b3cf-6e1fef345ba8")
+ (property "Reference" "U1" (at 193.50 51.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "LM358P" (at 193.50 53.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket_LongPads" (at 190.50 59.69 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "7f6a1c35-887a-54f6-9a64-1e80d7c68716"))
+ (pin "2" (uuid "de3cccf8-6f83-5908-bd52-d1a7d9743b39"))
+ (pin "3" (uuid "23499ca3-06ea-5523-9752-b5757edc437e"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "U1") (unit 1)))))
+(wire (pts (xy 198.12 59.69) (xy 200.66 59.69)) (stroke (width 0) (type default)) (uuid "0ada0065-03f0-526c-a415-b7586f001f61"))
+(label "BUF" (at 200.66 59.69 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "497cdd15-fcfd-5836-9949-5a8e4de490c9"))
+(wire (pts (xy 182.88 62.23) (xy 180.34 62.23)) (stroke (width 0) (type default)) (uuid "bb2dd248-6682-5184-a185-13105b2216b9"))
+(label "BUF" (at 180.34 62.23 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "be53754b-c2a2-5b2f-bf5b-adc527f048c7"))
+(wire (pts (xy 182.88 57.15) (xy 180.34 57.15)) (stroke (width 0) (type default)) (uuid "62587aac-d2b9-5c82-8aa8-fc646396d71b"))
+(label "IN" (at 180.34 57.15 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "3349deeb-0d3b-5b06-8b4b-f04f3b401900"))
+(symbol (lib_id "Amplifier_Operational:LM2904") (at 224.79 59.69 0) (unit 2) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1449520a-c36f-52a8-b572-8c63974dce9f")
+ (property "Reference" "U1" (at 227.79 51.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "LM358P" (at 227.79 53.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket_LongPads" (at 224.79 59.69 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "5" (uuid "5aa493b9-f308-545b-89b3-d8ef19bf42a5"))
+ (pin "6" (uuid "e170c0ec-a5f4-538f-aa22-ed178a2b3945"))
+ (pin "7" (uuid "65199c00-564e-5872-8661-e5226cf2c7fd"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "U1") (unit 2)))))
+(wire (pts (xy 217.17 57.15) (xy 214.63 57.15)) (stroke (width 0) (type default)) (uuid "bdf2ab3a-2dc3-5540-bd13-9d795dc22dd7"))
+(label "BUF" (at 214.63 57.15 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "88e93bd3-d670-5222-92aa-81eb7b0fbe6c"))
+(wire (pts (xy 217.17 62.23) (xy 214.63 62.23)) (stroke (width 0) (type default)) (uuid "2f79a595-150a-5f1b-8eca-2441ac142f24"))
+(label "FB" (at 214.63 62.23 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "22867206-2930-5b20-9d09-c95577c01958"))
+(wire (pts (xy 232.41 59.69) (xy 234.95 59.69)) (stroke (width 0) (type default)) (uuid "a30996df-352b-5223-b6e5-0218b8426d97"))
+(label "OUTB" (at 234.95 59.69 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2a17cd05-c370-5e91-90d5-bd26af9f0af7"))
+(symbol (lib_id "Amplifier_Operational:LM2904") (at 190.50 100.33 0) (unit 3) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "de239447-28a9-5bb2-88e1-22d4e4858c42")
+ (property "Reference" "U1" (at 193.50 92.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "LM358P" (at 193.50 94.33 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket_LongPads" (at 190.50 100.33 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (pin "4" (uuid "47ad98e7-4a74-5dbd-80e1-b52d409c7739"))
+ (pin "8" (uuid "91f2609d-2771-50e9-a450-8b4f0f5b13e9"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "U1") (unit 3)))))
+(wire (pts (xy 187.96 107.95) (xy 187.96 110.49)) (stroke (width 0) (type default)) (uuid "4512e7b5-f931-543a-80d0-d34fe7e9f5c5"))
+(label "GND" (at 187.96 110.49 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "0eef04a5-6b5b-531d-ae8e-7a513ca9afb5"))
+(wire (pts (xy 187.96 92.71) (xy 187.96 90.17)) (stroke (width 0) (type default)) (uuid "1ec4bf20-4d45-52d7-826e-077399c7e582"))
+(label "5VF" (at 187.96 90.17 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "0806f0cc-2ca1-5785-8475-117d75849c2b"))
+(symbol (lib_id "power:PWR_FLAG") (at 30.48 175.26 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "16e34c56-3a80-51ab-a657-a85a659e4e28")
+ (property "Reference" "#FLG01" (at 30.48 175.26 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (property "Value" "PWR_FLAG" (at 30.48 171.26 0) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "cd4b2083-a06f-50d7-bcbb-fab066c403c2"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "#FLG01") (unit 1)))))
+(label "5VF" (at 30.48 175.26 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "1116e65b-1628-59dd-8d24-377bcf750b53"))
+(symbol (lib_id "power:PWR_FLAG") (at 54.61 175.26 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6b7f76b2-1a36-5bbb-902a-0cbeab420549")
+ (property "Reference" "#FLG02" (at 54.61 175.26 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (property "Value" "PWR_FLAG" (at 54.61 171.26 0) (effects (font (size 1.27 1.27))))
+ (pin "1" (uuid "31cc1fed-5974-5318-a878-7578610fa5fa"))
+ (instances (project "preamp" (path "/a076a4f6-9469-53c3-a163-729fe37c8134" (reference "#FLG02") (unit 1)))))
+(label "GND" (at 54.61 175.26 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "0a0e02f7-ced4-5c75-b4c5-a539491e7eaf"))
+(sheet_instances (path "/" (page "1"))))
