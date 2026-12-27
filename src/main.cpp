@@ -1,19 +1,26 @@
+#include "audio/ring_buffer.h"
+#include "audio/tone_source.h"
 #include "bsp/board_api.h"
 
 namespace {
-constexpr uint32_t kBlinkIntervalMs = 500;
-}
+RingBuffer buffer;
+ToneSource tone(buffer);
+}  // namespace
 
+// Prueba sin USB: el LED cambia cada 24000 muestras, medio segundo a 48 kHz.
 int main() {
   board_init();
+  tone.start();
 
-  uint32_t last_toggle_ms = 0;
+  constexpr size_t kSamplesPerToggle = kSampleRateHz / 2;
+  size_t received = 0;
   bool led_on = false;
 
   while (true) {
-    const uint32_t now_ms = tusb_time_millis_api();
-    if (now_ms - last_toggle_ms >= kBlinkIntervalMs) {
-      last_toggle_ms = now_ms;
+    Sample samples[48];
+    received += buffer.pop(samples, 48);
+    if (received >= kSamplesPerToggle) {
+      received -= kSamplesPerToggle;
       led_on = !led_on;
       board_led_write(led_on);
     }
