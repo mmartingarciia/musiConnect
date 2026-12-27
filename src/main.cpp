@@ -6,7 +6,7 @@
 
 namespace {
 
-// Voltímetro para armar el preamp: ver "Armado paso a paso" en el README.
+// Voltímetro para armar el preamp: ver "Sin multímetro" en el README.
 constexpr bool kVoltmeterEnabled = false;
 
 // Tono de prueba en PTE30, para unir con PTE20 sin el preamp.
