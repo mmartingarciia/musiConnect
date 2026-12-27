@@ -15,11 +15,15 @@ family_initialize_project(${PROJECT_NAME} ${CMAKE_CURRENT_LIST_DIR})
 add_executable(${PROJECT_NAME}
   src/main.cpp
   src/startup.c
+  src/audio/internal_adc_source.cpp
   src/audio/tone_source.cpp
+  src/test/dac_tone.cpp
   src/usb/usb_descriptors.cpp
   src/usb/usb_microphone.cpp
+  ${SDK_DIR}/drivers/adc16/fsl_adc16.c
   )
-target_include_directories(${PROJECT_NAME} PUBLIC src)
+target_include_directories(${PROJECT_NAME} PUBLIC src ${SDK_DIR}/drivers/adc16)
+set_source_files_properties(${SDK_DIR}/drivers/adc16/fsl_adc16.c PROPERTIES COMPILE_OPTIONS -w)
 set_target_properties(${PROJECT_NAME} PROPERTIES CXX_STANDARD 17 CXX_STANDARD_REQUIRED ON)
 target_compile_options(${PROJECT_NAME} PRIVATE
   $<$<COMPILE_LANGUAGE:CXX>:-fno-exceptions -fno-rtti -fno-threadsafe-statics>

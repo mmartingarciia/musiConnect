@@ -2,7 +2,7 @@
 
 Interfaz de audio USB para conectar instrumentos a una computadora, con una **NXP FRDM-KL25Z** como controlador.
 
-**Estado:** etapa 2 terminada: la computadora reconoce la placa como micrófono y recibe el tono de prueba. Falta leer el ADC.
+**Estado:** etapa 3 terminada: la computadora reconoce la placa como micrófono. El ADC interno lee bien el tono de prueba por cable (PTE30 a PTE20), sin cortes; falta conectar el preamp.
 
 ## Cómo funciona
 
@@ -148,6 +148,12 @@ aplay build/tono.wav
 
 Se tiene que escuchar un tono continuo de 440 Hz.
 
+### Probar el ADC sin el preamp
+
+Con la placa desconectada, unir **PTE30** con **PTE20** con un cable. La placa genera el tono en PTE30 y lo lee en PTE20, así que la grabación tiene que tener el mismo tono de 440 Hz. Sin el cable no tiene que aparecer.
+
+Antes de conectar el preamp a PTE20, sacar el cable y poner `kDacToneEnabled` en `false` en `src/main.cpp`.
+
 ## Estructura del código
 
 ```
@@ -156,7 +162,7 @@ AudioSource → buffer circular → USB
 
 `AudioSource` es la interfaz común de las tres fuentes: tono de prueba, ADC interno y PCM1808. La parte USB no sabe cuál está en uso.
 
-La fuente empuja las muestras al buffer a su propio ritmo y el USB se lleva lo que haya. El tono usa una interrupción por muestra; el ADC interno va a usar DMA.
+La fuente empuja las muestras al buffer a su propio ritmo y el USB se lleva lo que haya. El tono usa una interrupción por muestra; el ADC interno usa DMA y junta bloques de 1 ms.
 
 | Archivo | Qué hace |
 |---|---|
@@ -165,6 +171,9 @@ La fuente empuja las muestras al buffer a su propio ritmo y el USB se lleva lo q
 | `src/audio/ring_buffer.h` | Buffer circular de 256 muestras |
 | `src/audio/sine_oscillator.h` | Genera la senoidal |
 | `src/audio/tone_source.*` | Tono de 440 Hz con el timer PIT |
+| `src/audio/internal_adc_source.*` | Lee PTE20 con el ADC interno, a 48 kHz |
+| `src/audio/dc_blocker.h` | Centra la señal en cero (pasa-altos de unos 3,7 Hz, por software) |
+| `src/test/dac_tone.*` | Solo para pruebas: tono de 440 Hz en PTE30 |
 | `src/usb/usb_descriptors.cpp` | Presenta la placa como micrófono UAC1 |
 | `src/usb/usb_microphone.*` | Pasa las muestras del buffer al USB |
 | `src/main.cpp` | Une todo; el LED queda prendido mientras se graba |
@@ -196,7 +205,7 @@ La fuente empuja las muestras al buffer a su propio ritmo y el USB se lleva lo q
 **Fase 1**
 1. ~~Compilar y cargar un blink con la base de software elegida.~~ Hecho.
 2. ~~Enviar por USB un tono generado por el KL25Z.~~ Hecho: 440,000 Hz, sin cortes en 18 segundos de grabación en Linux.
-3. Leer el ADC interno a 48 kHz y enviarlo por USB.
+3. ~~Leer el ADC interno a 48 kHz y enviarlo por USB.~~ Hecho: tono de prueba por cable, sin cortes en 11 segundos, con el ruido 58 dB por debajo del tono (a la mitad de la escala).
 4. Armar el preamp y medir el ruido.
 
 **Fase 2**
