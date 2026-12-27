@@ -63,7 +63,7 @@ El LED verde queda prendido mientras algún programa usa la entrada.
 | R8 | 10 Ω |
 | C1 | 22 nF (223) |
 | C2, C3 | 10 µF electrolítico |
-| C4 | 10 nF (103) |
+| C4 | 4,7 nF (472) |
 | C5 | 100 µF electrolítico |
 | C6 | 100 nF (104) |
 | D1, D2 | 1N4148 |
@@ -74,7 +74,7 @@ Además: protoboard, cables cortos y un cable USB de datos.
 
 ![Esquemático del preamp](hardware/preamp/esquematico.svg)
 
-El dibujo muestra C4 de 4,7 nF: usar **10 nF**, que deja pasar menos ruido.
+C4 es de 4,7 nF según los cálculos. En el prototipo se usó uno de 10 nF (103) y funciona bien: filtra más y baja un poco los agudos (1 dB a 10 kHz).
 
 Patas del LM358P, visto de arriba y con la muesca hacia arriba:
 

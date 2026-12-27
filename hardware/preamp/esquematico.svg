@@ -201,6 +201,7 @@
 <text x="760" y="716" text-anchor="start" class="">• C6 lo más cerca posible de las patas 8 y 4.</text>
 <text x="760" y="738" text-anchor="start" class="">• Pin PTE20: máximo 3,6 V. No omitir R6 ni R7.</text>
 <text x="760" y="760" text-anchor="start" class="">• D1 y D2: la raya es el cátodo (arriba en el dibujo).</text>
+<text x="760" y="782" text-anchor="start" class="">• C4: 4,7 nF por cálculo; el prototipo usa 10 nF.</text>
 <text x="40" y="50" text-anchor="start" class="title">MusiConnect: preamp de la fase 1</text>
 <text x="40" y="74" text-anchor="start" class="">Ganancia ×1 a ×11. Valores simulados, sin medir en un circuito real.</text>
 </svg>
