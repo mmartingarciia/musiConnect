@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 820" width="1220" height="820">
+<style>rect,polyline,polygon,circle{fill:none;stroke:#1b1f24;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.bg{fill:#fff;stroke:none}.dot,.fill{fill:#1b1f24}text{font:14px sans-serif;fill:#1b1f24}.ref{font-weight:bold}.pin{font-size:12px;fill:#57606a}.pwr{font-weight:bold;fill:#b42318}.sg{font-size:18px}.pol{font-size:14px}.h{font-size:16px;font-weight:bold}.title{font-size:22px;font-weight:bold}</style>
+<rect class="bg" width="1220" height="820"/>
+<rect x="40" y="196" width="60" height="78" rx="6"/>
+<text x="70" y="182" text-anchor="middle" class="ref">J1 jack 6,35 mm</text>
+<text x="70" y="224" text-anchor="middle" class="pin">punta</text>
+<text x="70" y="264" text-anchor="middle" class="pin">malla</text>
+<polyline points="100,220 120,220"/>
+<polyline points="100,260 120,260 120,290"/>
+<polyline points="106,290 134,290"/>
+<polyline points="111,295 129,295"/>
+<polyline points="116,300 124,300"/>
+<polyline points="120,220 149,220"/>
+<polyline points="201,220 230,220"/>
+<rect x="149" y="211" width="52" height="18"/>
+<text x="175" y="188" text-anchor="middle" class="ref">R1</text>
+<text x="175" y="205" text-anchor="middle" class="">1 kΩ</text>
+<polyline points="230,220 270,220"/>
+<polyline points="280,220 320,220"/>
+<polyline points="270,204 270,236"/>
+<polyline points="280,204 280,236"/>
+<text x="275" y="181" text-anchor="middle" class="ref">C1</text>
+<text x="275" y="198" text-anchor="middle" class="">22 nF</text>
+<polyline points="320,220 500,220"/>
+<circle cx="330" cy="220" r="4" class="dot"/>
+<polyline points="330,220 330,284"/>
+<polyline points="330,336 330,400"/>
+<rect x="321" y="284" width="18" height="52"/>
+<text x="314" y="307" text-anchor="end" class="ref">R2</text>
+<text x="314" y="324" text-anchor="end" class="">1 MΩ</text>
+<circle cx="420" cy="220" r="4" class="dot"/>
+<polyline points="420,110 420,155"/>
+<polyline points="420,175 420,220"/>
+<polygon points="409,175 431,175 420,155"/>
+<polyline points="409,155 431,155"/>
+<text x="438" y="162" text-anchor="start" class="ref">D1</text>
+<text x="438" y="179" text-anchor="start" class="">1N4148</text>
+<polyline points="408,110 432,110"/>
+<text x="420" y="102" text-anchor="middle" class="pwr">5VF</text>
+<polyline points="420,220 420,265"/>
+<polyline points="420,285 420,330"/>
+<polygon points="409,285 431,285 420,265"/>
+<polyline points="409,265 431,265"/>
+<text x="402" y="272" text-anchor="end" class="ref">D2</text>
+<text x="402" y="289" text-anchor="end" class="">1N4148</text>
+<polyline points="406,330 434,330"/>
+<polyline points="411,335 429,335"/>
+<polyline points="416,340 424,340"/>
+<polygon points="500,197 500,293 590,245"/>
+<text x="513" y="227" text-anchor="middle" class="sg">+</text>
+<text x="513" y="276" text-anchor="middle" class="sg">−</text>
+<text x="538" y="250" text-anchor="middle" class="ref">U1A</text>
+<text x="492" y="215" text-anchor="end" class="pin">3</text>
+<text x="492" y="287" text-anchor="end" class="pin">2</text>
+<text x="594" y="237" text-anchor="start" class="pin">1</text>
+<polyline points="590,245 620,245"/>
+<polyline points="500,270 480,270 480,320 605,320 605,245"/>
+<circle cx="605" cy="245" r="4" class="dot"/>
+<polyline points="620,245 660,245 660,220 690,220"/>
+<polygon points="690,197 690,293 780,245"/>
+<text x="703" y="227" text-anchor="middle" class="sg">+</text>
+<text x="703" y="276" text-anchor="middle" class="sg">−</text>
+<text x="728" y="250" text-anchor="middle" class="ref">U1B</text>
+<text x="682" y="215" text-anchor="end" class="pin">5</text>
+<text x="682" y="287" text-anchor="end" class="pin">6</text>
+<text x="784" y="237" text-anchor="start" class="pin">7</text>
+<polyline points="780,245 860,245"/>
+<circle cx="810" cy="245" r="4" class="dot"/>
+<polyline points="690,270 660,270 660,350"/>
+<circle cx="660" cy="350" r="4" class="dot"/>
+<polyline points="660,350 709,350"/>
+<polyline points="761,350 810,350"/>
+<rect x="709" y="341" width="52" height="18"/>
+<text x="735" y="318" text-anchor="middle" class="ref">RV1 (potenciómetro)</text>
+<text x="735" y="335" text-anchor="middle" class="">100 kΩ lineal</text>
+<polyline points="810,350 810,245"/>
+<polyline points="735,376 735,361"/>
+<polygon points="730,369 740,369 735,360" class="fill"/>
+<polyline points="735,376 790,376 790,350"/>
+<circle cx="790" cy="350" r="4" class="dot"/>
+<polyline points="660,350 660,369"/>
+<polyline points="660,421 660,440"/>
+<rect x="651" y="369" width="18" height="52"/>
+<text x="644" y="392" text-anchor="end" class="ref">R5</text>
+<text x="644" y="409" text-anchor="end" class="">10 kΩ</text>
+<polyline points="660,440 660,470"/>
+<polyline points="660,480 660,510"/>
+<polyline points="644,470 676,470"/>
+<polyline points="644,480 676,480"/>
+<text x="647" y="464" text-anchor="middle" class="pol">+</text>
+<text x="682" y="472" text-anchor="start" class="ref">C3</text>
+<text x="682" y="489" text-anchor="start" class="">10 µF</text>
+<polyline points="646,510 674,510"/>
+<polyline points="651,515 669,515"/>
+<polyline points="656,520 664,520"/>
+<polyline points="860,245 884,245"/>
+<polyline points="936,245 960,245"/>
+<rect x="884" y="236" width="52" height="18"/>
+<text x="910" y="213" text-anchor="middle" class="ref">R6</text>
+<text x="910" y="230" text-anchor="middle" class="">1 kΩ</text>
+<polyline points="960,245 1090,245"/>
+<circle cx="970" cy="245" r="4" class="dot"/>
+<circle cx="1040" cy="245" r="4" class="dot"/>
+<polyline points="970,245 970,271"/>
+<polyline points="970,323 970,350"/>
+<rect x="961" y="271" width="18" height="52"/>
+<text x="954" y="294" text-anchor="end" class="ref">R7</text>
+<text x="954" y="311" text-anchor="end" class="">4,7 kΩ</text>
+<polyline points="956,350 984,350"/>
+<polyline points="961,355 979,355"/>
+<polyline points="966,360 974,360"/>
+<polyline points="1040,245 1040,292"/>
+<polyline points="1040,302 1040,350"/>
+<polyline points="1024,292 1056,292"/>
+<polyline points="1024,302 1056,302"/>
+<text x="1062" y="294" text-anchor="start" class="ref">C4</text>
+<text x="1062" y="311" text-anchor="start" class="">4,7 nF</text>
+<polyline points="1026,350 1054,350"/>
+<polyline points="1031,355 1049,355"/>
+<polyline points="1036,360 1044,360"/>
+<circle cx="1096" cy="245" r="6"/>
+<text x="1110" y="241" text-anchor="start" class="ref">PTE20</text>
+<text x="1110" y="258" text-anchor="start" class="">KL25Z</text>
+<polyline points="330,400 330,440"/>
+<circle cx="330" cy="440" r="4" class="dot"/>
+<polyline points="200,440 400,440"/>
+<polyline points="90,440 119,440"/>
+<polyline points="171,440 200,440"/>
+<rect x="119" y="431" width="52" height="18"/>
+<text x="145" y="408" text-anchor="middle" class="ref">R3</text>
+<text x="145" y="425" text-anchor="middle" class="">18 kΩ</text>
+<polyline points="90,440 90,420"/>
+<polyline points="78,420 102,420"/>
+<text x="90" y="412" text-anchor="middle" class="pwr">5VF</text>
+<polyline points="330,440 330,464"/>
+<polyline points="330,516 330,540"/>
+<rect x="321" y="464" width="18" height="52"/>
+<text x="314" y="487" text-anchor="end" class="ref">R4</text>
+<text x="314" y="504" text-anchor="end" class="">10 kΩ</text>
+<polyline points="316,540 344,540"/>
+<polyline points="321,545 339,545"/>
+<polyline points="326,550 334,550"/>
+<polyline points="400,440 400,485"/>
+<polyline points="400,495 400,540"/>
+<polyline points="384,485 416,485"/>
+<polyline points="384,495 416,495"/>
+<text x="387" y="479" text-anchor="middle" class="pol">+</text>
+<text x="422" y="487" text-anchor="start" class="ref">C2</text>
+<text x="422" y="504" text-anchor="start" class="">10 µF</text>
+<polyline points="386,540 414,540"/>
+<polyline points="391,545 409,545"/>
+<polyline points="396,550 404,550"/>
+<text x="345" y="432" text-anchor="start" class="pin">VREF ≈ 1,8 V</text>
+<text x="60" y="622" text-anchor="start" class="h">Alimentación</text>
+<polyline points="78,670 102,670"/>
+<text x="90" y="662" text-anchor="middle" class="pwr">5 V USB</text>
+<polyline points="90,670 90,690 100,690"/>
+<polyline points="100,690 129,690"/>
+<polyline points="181,690 210,690"/>
+<rect x="129" y="681" width="52" height="18"/>
+<text x="155" y="658" text-anchor="middle" class="ref">R8</text>
+<text x="155" y="675" text-anchor="middle" class="">10 Ω</text>
+<polyline points="210,690 470,690"/>
+<circle cx="250" cy="690" r="4" class="dot"/>
+<polyline points="250,690 250,725"/>
+<polyline points="250,735 250,770"/>
+<polyline points="234,725 266,725"/>
+<polyline points="234,735 266,735"/>
+<text x="237" y="719" text-anchor="middle" class="pol">+</text>
+<text x="272" y="727" text-anchor="start" class="ref">C5</text>
+<text x="272" y="744" text-anchor="start" class="">100 µF</text>
+<polyline points="236,770 264,770"/>
+<polyline points="241,775 259,775"/>
+<polyline points="246,780 254,780"/>
+<circle cx="360" cy="690" r="4" class="dot"/>
+<polyline points="360,690 360,725"/>
+<polyline points="360,735 360,770"/>
+<polyline points="344,725 376,725"/>
+<polyline points="344,735 376,735"/>
+<text x="382" y="727" text-anchor="start" class="ref">C6</text>
+<text x="382" y="744" text-anchor="start" class="">100 nF</text>
+<polyline points="346,770 374,770"/>
+<polyline points="351,775 369,775"/>
+<polyline points="356,780 364,780"/>
+<polyline points="470,690 470,680"/>
+<polyline points="458,680 482,680"/>
+<text x="470" y="672" text-anchor="middle" class="pwr">5VF</text>
+<rect x="560" y="672" width="100" height="90" rx="4"/>
+<text x="610" y="722" text-anchor="middle" class="ref">U1 LM358P</text>
+<polyline points="610,672 610,655"/>
+<polyline points="598,655 622,655"/>
+<text x="610" y="647" text-anchor="middle" class="pwr">5VF</text>
+<text x="618" y="686" text-anchor="start" class="pin">8</text>
+<polyline points="610,762 610,780"/>
+<polyline points="596,780 624,780"/>
+<polyline points="601,785 619,785"/>
+<polyline points="606,790 614,790"/>
+<text x="618" y="756" text-anchor="start" class="pin">4</text>
+<text x="760" y="672" text-anchor="start" class="">• 5VF son los 5 V después de R8: todos los puntos 5VF van unidos.</text>
+<text x="760" y="694" text-anchor="start" class="">• Todos los GND van unidos al GND de la placa.</text>
+<text x="760" y="716" text-anchor="start" class="">• C6 lo más cerca posible de las patas 8 y 4.</text>
+<text x="760" y="738" text-anchor="start" class="">• Pin PTE20: máximo 3,6 V. No omitir R6 ni R7.</text>
+<text x="760" y="760" text-anchor="start" class="">• D1 y D2: la raya es el cátodo (arriba en el dibujo).</text>
+<text x="40" y="50" text-anchor="start" class="title">MusiConnect: preamp de la fase 1</text>
+<text x="40" y="74" text-anchor="start" class="">Ganancia ×1 a ×11. Valores simulados, sin medir en un circuito real.</text>
+</svg>
