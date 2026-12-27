@@ -16,6 +16,8 @@ add_executable(${PROJECT_NAME}
   src/main.cpp
   src/startup.c
   src/audio/tone_source.cpp
+  src/usb/usb_descriptors.cpp
+  src/usb/usb_microphone.cpp
   )
 target_include_directories(${PROJECT_NAME} PUBLIC src)
 set_target_properties(${PROJECT_NAME} PROPERTIES CXX_STANDARD 17 CXX_STANDARD_REQUIRED ON)
