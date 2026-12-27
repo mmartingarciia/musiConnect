@@ -97,9 +97,16 @@ void InternalAdcSource::onBlockReady() {
   filling_ ^= 1;
   armDma();  // primero, para no perder la próxima lectura
 
+  uint32_t sum = 0;
   for (uint32_t i = 0; i < kBlockSize; ++i) {
-    buffer_.push(dc_blocker_.process(ready[i]));  // si está lleno, la muestra se descarta
+    const uint16_t reading = ready[i];
+    sum += reading;
+    const Sample sample = output_ == Output::kRawVoltage
+                              ? static_cast<Sample>(static_cast<int32_t>(reading) - 32768)
+                              : dc_blocker_.process(reading);
+    buffer_.push(sample);  // si está lleno, la muestra se descarta
   }
+  last_average_ = static_cast<uint16_t>(sum / kBlockSize);
 }
 
 extern "C" void DMA0_IRQHandler(void) {
